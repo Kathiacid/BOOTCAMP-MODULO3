@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SASS</title>
+    <link rel="stylesheet" href="../SRC/SCSS/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body class="container">
+
+    <header class="header">
+        <h1 class="header__title">Nuestros planes</h1>
+        <p class="header__subtitle">Elige la potencia que necesitas para tu proyecto</p>
+    </header>
+
+    <main>
+        <div class="card-grid">
+            <article class="card card--basic">
+                <h2 class="card__tittle">Basico</h2>
+                <p class="card__price">$19<span>/mes</span></p>
+                <ul class="card__features">
+                    <li>1 usuario</li>
+                    <li>5GB Almacenamiento</li>
+                    <li>Soporte Email</li>
+                </ul>
+                <button class="btn btn--outline">Empezar</button>
+            </article>
+            <article class="card card--pro">
+                <div class="card__badge">Recomendado</div>
+                <h2 class="card__tittle">Profesional</h2>
+                <p class="card__price">$49<span>/mes</span></p>
+                <ul class="card__features">
+                    <li>5 usuarios</li>
+                    <li>50GB Almacenamiento</li>
+                    <li>Soporte 24/7</li>
+                </ul>
+                <button class="btn btn--primary">Obtener pro</button>
+            </article>
+            <article class="card card--enterprise">
+                <h2 class="card__tittle">Empresas</h2>
+                <p class="card__price">$99<span>/mes</span></p>
+                <ul class="card__features">
+                    <li>Usuarios Ilimitados</li>
+                    <li>1TB Almacenamiento</li>
+                    <li>Agente dedicado</li>
+                </ul>
+                <button class="btn btn--outline">Contactar</button>
+            </article>
+
+        </div>
+    </main>
+
+</body>
+</html>
